@@ -1,0 +1,7 @@
+data/raw/
+data/bronze/
+data/silver/
+data/gold/
+data/ref/stations.txt
+.ipynb_checkpoints/
+__pycache__/
