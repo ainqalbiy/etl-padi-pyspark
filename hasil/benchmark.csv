@@ -1,0 +1,7 @@
+skenario,data,waktu_median_detik,ukuran_disk_mb
+"Pandas, CSV",1 tahun,32.66,1271.4
+"PySpark, CSV",1 tahun,38.73,1271.4
+"PySpark, CSV",3 tahun,113.9,3886.79
+"PySpark, CSV",6 tahun,238.81,7770.47
+"PySpark PRCP, CSV",6 tahun,237.88,7770.47
+"PySpark PRCP, Parquet",6 tahun,27.05,777.07
