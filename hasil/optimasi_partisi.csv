@@ -1,0 +1,6 @@
+shuffle_partitions,mode_cache,waktu_median_detik
+8,tanpa_cache,27.02
+16,tanpa_cache,26.51
+64,tanpa_cache,26.27
+200,tanpa_cache,26.76
+16,dengan_cache,32.92
