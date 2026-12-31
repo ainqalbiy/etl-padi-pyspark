@@ -1,0 +1,35 @@
+provinsi,jml_tahun,avg_prod_jt_ton,avg_pv_ku_ha,avg_suhu_c,avg_hujan_mentah_mm
+Jawa Timur,5,9.6483,56.7,28.28,15.25
+Jawa Tengah,5,9.2879,56.3,28.25,22.62
+Jawa Barat,5,9.0662,57.31,24.82,13.9
+Sulawesi Selatan,5,4.9708,50.52,27.54,19.26
+Sumatera Selatan,5,2.7626,53.45,27.71,15.76
+Lampung,5,2.6746,51.16,27.37,9.67
+Sumatera Utara,5,2.0851,51.85,27.32,15.13
+Banten,5,1.6568,52.07,27.69,12.68
+Aceh,5,1.5931,55.24,27.32,17.1
+Nusa Tenggara Barat,5,1.4363,51.69,27.47,13.01
+Sumatera Barat,5,1.3834,48.21,27.17,14.32
+Kalimantan Selatan,5,0.9782,40.1,27.73,18.98
+Sulawesi Tengah,5,0.7974,45.3,27.63,12.95
+Nusa Tenggara Timur,5,0.7375,41.3,27.84,14.9
+Kalimantan Barat,5,0.7373,30.94,27.49,14.24
+Bali,5,0.6281,60.24,27.8,9.81
+DI Yogyakarta,5,0.5257,49.4,,
+Sulawesi Tenggara,5,0.5154,41.35,27.57,6.49
+Kalimantan Tengah,5,0.376,31.91,27.57,13.49
+Sulawesi Barat,5,0.324,51.29,28.01,9.55
+Jambi,5,0.3039,45.68,25.32,10.02
+Bengkulu,5,0.281,48.41,27.24,21.5
+Sulawesi Utara,5,0.2474,42.27,27.46,41.98
+Kalimantan Timur,5,0.2446,37.76,27.84,9.64
+Gorontalo,5,0.2377,49.37,27.35,10.77
+Riau,5,0.2205,39.9,27.27,16.41
+Papua,5,0.2143,40.34,26.28,13.19
+Maluku,5,0.0982,38.35,27.32,14.06
+Kepulauan Bangka Belitung,5,0.0666,39.48,26.98,15.46
+Maluku Utara,5,0.0308,36.85,27.45,9.99
+Kalimantan Utara,5,0.0296,35.17,27.73,22.19
+Papua Barat,5,0.0244,40.47,27.39,22.82
+DKI Jakarta,5,0.003,50.45,28.93,11.16
+Kepulauan Riau,5,0.0006,28.7,27.58,15.43
