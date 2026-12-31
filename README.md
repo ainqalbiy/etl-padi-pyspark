@@ -2,6 +2,9 @@
 
 Pipeline *End-to-End* berbasis **PySpark** dengan arsitektur **Medallion (Bronze → Silver → Gold)** untuk memproses data cuaca harian global **GHCN-Daily (`2020–2025`)** dan menggabungkannya dengan data produksi padi nasional **BPS (`2020–2024`)**, dilengkapi *benchmark* performa **Pandas vs PySpark**, eksperimen optimasi partisi/caching, visualisasi, serta pemodelan awal **PySpark MLlib**.
 
+## Link Video
+https://drive.google.com/drive/folders/18UBsK6x5fwkY069vs6xd2dZYMtaA-w3H?usp=sharing 
+
 ## Struktur Repositori
 
 ```text
@@ -22,6 +25,8 @@ etl-padi-pyspark/
 │   ├── 05_sebaran_stasiun_indonesia_rapi.png # Peta sebaran stasiun cuaca Indonesia
 │   ├── bukti_oom_pandas_3thn.png         # Bukti crash RAM (OOM) Pandas pada data 3 tahun
 │   └── analisis/                         # 6 file CSV output revisi dari notebook 05
+├── laporan/
+│   ├── laporan-etl-padi-pyspark.pdf          
 ├── notebooks/
 │   ├── 01_ingestion_eda.ipynb            # Ingesti data mentah, EDA & pembuatan layer Bronze
 │   ├── 02_etl_silver_gold.ipynb          # Pembersihan, pemetaan stasiun, agregasi & layer Silver/Gold
